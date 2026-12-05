@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180" role="img" aria-label="Lâmpada sustentável com símbolo de reciclagem">
+  <ellipse cx="100" cy="162" rx="46" ry="8" fill="#0f4d1b" opacity="0.12"/>
+  <!-- Soft rays -->
+  <g stroke="#7bb83a" stroke-width="4" stroke-linecap="round">
+    <line x1="100" y1="12" x2="100" y2="23"/>
+    <line x1="48" y1="34" x2="56" y2="42"/>
+    <line x1="152" y1="34" x2="144" y2="42"/>
+    <line x1="34" y1="74" x2="45" y2="74"/>
+    <line x1="166" y1="74" x2="155" y2="74"/>
+  </g>
+  <!-- Bulb glass -->
+  <path d="M 100 30 C 71 30 52 51 52 76 C 52 94 63 107 72 117 C 76 122 78 128 79 133 L 121 133 C 122 128 124 122 128 117 C 137 107 148 94 148 76 C 148 51 129 30 100 30 Z" fill="#89c948" stroke="#116324" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Highlight inside bulb -->
+  <path d="M 68 58 C 72 46 82 40 92 38" fill="none" stroke="#d2e17b" stroke-width="5" stroke-linecap="round"/>
+  <!-- Recycling emblem inside bulb -->
+  <path d="M 90 70 L 100 58 L 110 70 M 89 88 L 83 77 L 95 77 M 112 77 L 117 88 L 104 89" fill="none" stroke="#0f4d1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Screw base -->
+  <rect x="81" y="133" width="38" height="19" rx="4" fill="#c7d1d9" stroke="#3c4854" stroke-width="3"/>
+  <line x1="82" y1="140" x2="118" y2="140" stroke="#3c4854" stroke-width="2.5"/>
+  <line x1="82" y1="146" x2="118" y2="146" stroke="#3c4854" stroke-width="2.5"/>
+  <path d="M 88 152 L 112 152 L 107 159 L 93 159 Z" fill="#6b7885" stroke="#3c4854" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

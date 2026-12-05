@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="EcoGestão — Projeto social de educação ambiental hídrica e energética em Caridade (CE). Troque recicláveis por produtos econômicos, cadastre sua família para doação de cestas básicas e veja dicas sustentáveis.">
+  <title>EcoGestão — Educação Hídrica e Energética em Caridade</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/shimeji.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Cabeçalho fixo -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#inicio" data-route-link="inicio" aria-label="EcoGestão — Ir para o início">
+        <img src="assets/logo.png" alt="" width="44" height="44" class="brand-logo">
+        <span class="brand-name">EcoGestão</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav"
+        aria-label="Abrir menu de navegação">
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active" data-route-link="inicio" aria-current="page">Ecogestão</a>
+          </li>
+          <li><a href="#troca" class="nav-link" data-route-link="troca">Sistema de troca</a></li>
+          <li><a href="#doacao" class="nav-link" data-route-link="doacao">Doação</a></li>
+          <li><a href="#dicas" class="nav-link" data-route-link="dicas">Dicas sustentáveis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- =====================================================
+         PÁGINA 1: INÍCIO (#inicio)
+         ===================================================== -->
+    <section id="inicio" class="page-view" data-route="inicio" aria-labelledby="hero-inicio-titulo">
+      <!-- Hero em tela cheia com foto aérea de Caridade -->
+      <div class="hero-home">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/hero-caridade.jpg" alt="" class="hero-bg-img">
+          <div class="hero-overlay-home"></div>
+        </div>
+        <div class="container hero-home-content">
+          <h1 id="hero-inicio-titulo" class="hero-title-main">Ecogestão</h1>
+          <p class="hero-subtitle-main">
+            Projeto focado na educação ambiental hídrica e energética em Caridade.
+          </p>
+          <div class="hero-actions">
+            <a href="#troca" class="btn btn-primary btn-lg" data-route-link="troca">Trocar recicláveis</a>
+            <a href="#doacao" class="btn btn-outline-light btn-lg" data-route-link="doacao">Pedir doação</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção Projeto -->
+      <div class="section-light watermark-surface">
+        <div class="container section-projeto">
+          <h2 class="section-heading section-heading-center">Projeto</h2>
+          <p class="projeto-text">
+            O EcoGestão é um projeto de educação hídrica e energética que incentiva o uso consciente da água e da
+            energia. Por meio de ações educativas, conscientiza a população sobre a importância de preservar os recursos
+            naturais. Entre suas iniciativas estão a distribuição de redutores de vazão, que diminuem o consumo de água,
+            e a troca de materiais recicláveis por lâmpadas LED, que ajudam a gastar menos energia.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bloco de destaque verde Doação de cestas básicas -->
+      <div class="donation-highlight-band">
+        <div class="container donation-highlight-grid">
+          <div class="donation-highlight-copy">
+            <h2 class="donation-highlight-title">Doação de cestas básicas</h2>
+            <p class="donation-highlight-text">
+              Cadastre sua família e saiba quando será a próxima entrega
+            </p>
+            <p class="donation-highlight-meta">
+              Próxima entrega: <strong data-config-field="data_proxima_doacao">14 de dezembro de 2026</strong>
+            </p>
+            <a href="https://forms.gle/F7y99KVY4URkZNfD8" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-lg js-google-forms-link">
+              Quero me cadastrar
+            </a>
+          </div>
+          <div class="donation-highlight-art">
+            <img src="assets/illustrations/cesta-basica.svg" alt="Ilustração de cesta básica com alimentos" width="340"
+              height="260">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA 2: SISTEMA DE TROCA (#troca)
+         ===================================================== -->
+    <section id="troca" class="page-view" data-route="troca" aria-labelledby="hero-troca-titulo" hidden>
+      <!-- Hero verde -->
+      <div class="hero-subpage">
+        <div class="container hero-troca-grid">
+          <div class="hero-subpage-copy">
+            <h1 id="hero-troca-titulo" class="hero-subpage-title">
+              Troque recicláveis e economize água e energia
+            </h1>
+            <p class="hero-subpage-text">
+              Separe seus materiais, traga para o EcoGestão e troque por produtos que reduzem o consumo em sua casa.
+            </p>
+          </div>
+          <div class="hero-troca-logo">
+            <img src="assets/logo.png" alt="Símbolo oficial do projeto EcoGestão" width="210" height="210">
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco Como participar (ilustrações maiores) -->
+      <div class="section-light watermark-surface">
+        <div class="container">
+          <h2 class="section-heading section-heading-center">Como participar</h2>
+          <p class="section-lead">Veja como funciona a troca nos dias de atendimento em Caridade.</p>
+
+          <div class="steps-flow steps-flow-lg">
+            <article class="step-item">
+              <div class="step-illustration step-illustration-lg">
+                <img src="assets/illustrations/passo-separe.png"
+                  alt="Caixa com materiais recicláveis separados, limpos e secos" width="250" height="205">
+              </div>
+              <h3 class="step-title">1. Separe</h3>
+              <p class="step-desc">Separe materiais limpos e secos, como PET, papelão, vidro e alumínio.</p>
+            </article>
+
+            <div class="step-arrow" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="40" height="40">
+                <path d="M12 7 L24 18 L12 29" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <article class="step-item">
+              <div class="step-illustration step-illustration-lg">
+                <img src="assets/illustrations/passo-entregue.png"
+                  alt="Mãos entregando caixa de recicláveis no ponto de coleta" width="270" height="205">
+              </div>
+              <h3 class="step-title">2. Entregue</h3>
+              <p class="step-desc">Leve até o ponto de coleta no dia e horário da ação.</p>
+            </article>
+
+            <div class="step-arrow" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="40" height="40">
+                <path d="M12 7 L24 18 L12 29" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <article class="step-item">
+              <div class="step-illustration step-illustration-lg">
+                <img src="assets/illustrations/passo-troque.png"
+                  alt="Lâmpada com símbolo de reciclagem representando economia de energia e água" width="230"
+                  height="205">
+              </div>
+              <h3 class="step-title">3. Troque</h3>
+              <p class="step-desc">Confira os produtos abaixo e veja quanto entregar para trocar.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco Recompensas sustentáveis (cards estilo produto) -->
+      <div class="section-light watermark-surface section-compact-top">
+        <div class="container">
+          <h2 class="section-heading section-heading-center">Recompensas sustentáveis</h2>
+          <p class="section-lead">Escolha seu produto e confira as quantidades de recicláveis limpos e secos aceitas
+            para troca.</p>
+
+          <div class="rewards-grid">
+            <article class="reward-card">
+              <div class="reward-media">
+                <img src="assets/illustrations/recompensa-ecobag.svg" alt="Ilustração de ecobag reutilizável"
+                  width="160" height="160">
+              </div>
+              <div class="reward-body">
+                <h3 class="reward-title">Ecobag</h3>
+                <p class="reward-exchange-label">Troque por (1 opção):</p>
+                <ul class="reward-quantities">
+                  <li><strong>20 unidades</strong> de garrafas PET 2L lavadas</li>
+                  <li><strong>12 unidades</strong> de latinhas de alumínio</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="reward-card">
+              <div class="reward-media">
+                <img src="assets/illustrations/recompensa-led.svg" alt="Ilustração de lâmpada LED econômica" width="160"
+                  height="160">
+              </div>
+              <div class="reward-body">
+                <h3 class="reward-title">Lâmpada LED</h3>
+                <p class="reward-exchange-label">Troque por (1 opção):</p>
+                <ul class="reward-quantities">
+                  <li><strong>20 unidades</strong> de garrafas PET 2L lavadas</li>
+                  <li><strong>12 unidades</strong> de latinhas de alumínio</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="reward-card">
+              <div class="reward-media">
+                <img src="assets/illustrations/recompensa-muda.svg" alt="Ilustração de mudinha de planta em vaso"
+                  width="160" height="160">
+              </div>
+              <div class="reward-body">
+                <h3 class="reward-title">Mudinha de planta</h3>
+                <p class="reward-exchange-label">Troque por (1 opção):</p>
+                <ul class="reward-quantities">
+                  <li><strong>12 unidades</strong> de garrafas PET 2L lavadas</li>
+                  <li><strong>10 unidades</strong> de latinhas de alumínio</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="reward-card">
+              <div class="reward-media">
+                <img src="assets/illustrations/recompensa-redutor.svg"
+                  alt="Ilustração de redutor de vazão para torneira" width="160" height="160">
+              </div>
+              <div class="reward-body">
+                <h3 class="reward-title">Redutor de vazão</h3>
+                <p class="reward-exchange-label">Troque por (1 opção):</p>
+                <ul class="reward-quantities">
+                  <li><strong>6 unidades</strong> de garrafas PET 2L lavadas</li>
+                  <li><strong>5 unidades</strong> de latinhas de alumínio</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <p class="rewards-footnote">
+            Quantidades de referência por unidade entregue. A disponibilidade pode variar conforme o estoque da ação.
+          </p>
+        </div>
+      </div>
+
+      <!-- Seção Ponto de coleta -->
+      <div class="collection-point-section">
+        <div class="container">
+          <h2 class="collection-point-title">Ponto de coleta</h2>
+          <p class="collection-point-subtitle">Confira o dia, o mês e o horário da próxima ação</p>
+
+          <div class="collection-cards-grid">
+            <div class="collection-card">
+              <span class="collection-card-label">Dia</span>
+              <strong class="collection-card-value" id="troca-dia">A definir</strong>
+            </div>
+            <div class="collection-card">
+              <span class="collection-card-label">Mês</span>
+              <strong class="collection-card-value" id="troca-mes">A definir</strong>
+            </div>
+            <div class="collection-card">
+              <span class="collection-card-label">Horário</span>
+              <strong class="collection-card-value" data-config-field="horario_troca">08h da manhã</strong>
+            </div>
+          </div>
+
+          <p class="collection-location-pill">
+            <span>Local de entrega:</span>
+            <strong data-config-field="local_troca">Praça da Igreja Matriz</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Seção Perguntas frequentes -->
+      <div class="section-light watermark-surface">
+        <div class="container faq-container">
+          <h2 class="section-heading section-heading-olive section-heading-center">Perguntas frequentes</h2>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-resp-1"
+                  id="faq-btn-1">
+                  <span>Preciso limpar os recicláveis?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-resp-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1" hidden>
+                <p>
+                  Sim. Passe uma água rápida para retirar restos de alimentos ou líquidos e deixe secar antes de levar
+                  ao ponto de coleta. Materiais limpos e secos evitam mau cheiro e permitem o reaproveitamento adequado.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-resp-2"
+                  id="faq-btn-2">
+                  <span>Posso trocar mais de uma vez?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-resp-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+                <p>
+                  Sim! Você pode participar em todas as ações do projeto. Sempre que juntar a quantidade mínima na sua
+                  casa, basta comparecer no dia e horário informados acima.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-resp-3"
+                  id="faq-btn-3">
+                  <span>Quais produtos eu recebo?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-resp-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+                <p>
+                  De acordo com o material e a quantidade entregue, você pode receber redutores de vazão para torneiras,
+                  lâmpadas LED econômicas, ecobags reutilizáveis ou mudinhas de plantas, conforme disponibilidade da
+                  ação.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA 3: DOAÇÃO (#doacao)
+         ===================================================== -->
+    <section id="doacao" class="page-view" data-route="doacao" aria-labelledby="hero-doacao-titulo" hidden>
+      <div class="hero-subpage">
+        <div class="container hero-subpage-single">
+          <h1 id="hero-doacao-titulo" class="hero-subpage-title">Doação de cestas básicas</h1>
+          <p class="hero-subpage-text">
+            Famílias da comunidade em situação de necessidade podem se cadastrar para receber uma cesta básica. Preencha
+            o formulário pelo botão abaixo.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bloco Como funciona -->
+      <div class="section-light watermark-surface">
+        <div class="container">
+          <h2 class="section-heading section-heading-center">Como funciona</h2>
+          <p class="section-lead">Um processo transparente, acolhedor e organizado para atender as famílias de Caridade.
+          </p>
+
+          <div class="how-cards-grid">
+            <article class="how-card">
+              <div class="how-card-icon">
+                <img src="assets/illustrations/doacao-cadastro.svg" alt="" width="96" height="96">
+              </div>
+              <h3 class="how-card-title">1. Preencha o cadastro</h3>
+              <p class="how-card-text">
+                Clique em “Quero participar” para abrir o formulário oficial e informar seus dados básicos e contato.
+              </p>
+            </article>
+
+            <article class="how-card">
+              <div class="how-card-icon">
+                <img src="assets/illustrations/doacao-analise.svg" alt="" width="96" height="96">
+              </div>
+              <h3 class="how-card-title">2. A equipe analisa as informações</h3>
+              <p class="how-card-text">
+                A equipe do EcoGestão confere os cadastros com atenção e organiza as entregas conforme a disponibilidade
+                de cestas.
+              </p>
+            </article>
+
+            <article class="how-card">
+              <div class="how-card-icon">
+                <img src="assets/illustrations/doacao-whatsapp.svg" alt="" width="96" height="96">
+              </div>
+              <h3 class="how-card-title">3. Você é avisado pelo WhatsApp sobre a data da entrega</h3>
+              <p class="how-card-text">
+                Quando sua família for atendida, nossa equipe envia mensagem pelo WhatsApp informando dia, horário e
+                local de retirada.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco Botão para Google Forms -->
+      <div class="section-light watermark-surface section-compact-top">
+        <div class="container doacao-layout">
+          <div class="forms-cta-card">
+            <div class="forms-cta-copy">
+              <h2 class="forms-cta-title">Cadastro para receber doação</h2>
+              <p class="forms-cta-desc">
+                O cadastro das famílias é feito gratuitamente pelo formulário oficial do projeto no Google Forms. Tenha
+                em mãos seu nome completo, endereço em Caridade, número de WhatsApp e quantidade de pessoas na
+                residência.
+              </p>
+              <div class="forms-cta-actions">
+                <a href="https://forms.gle/F7y99KVY4URkZNfD8" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-xl js-google-forms-link" id="btn-doacao-forms">
+                  Cadastrar minha família
+                </a>
+              </div>
+              <p class="forms-status-msg" id="forms-status-msg" role="status" aria-live="polite" hidden></p>
+            </div>
+            <div class="forms-cta-art">
+              <img src="assets/illustrations/cesta-basica.svg" alt="Ilustração de cesta básica" width="260"
+                height="200">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA 4: DICAS SUSTENTÁVEIS (#dicas)
+         ===================================================== -->
+    <section id="dicas" class="page-view" data-route="dicas" aria-labelledby="hero-dicas-titulo" hidden>
+      <!-- Hero com foto de copas de árvores -->
+      <div class="hero-photo-subpage">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/hero-dicas.jpg" alt="" class="hero-bg-img">
+          <div class="hero-overlay-dicas"></div>
+        </div>
+        <div class="container hero-photo-content">
+          <h1 id="hero-dicas-titulo" class="hero-subpage-title">Dicas sustentáveis</h1>
+          <p class="hero-subpage-text">
+            Você não precisa mudar tudo de uma vez. Escolha uma ação, faça hoje e veja a diferença.
+          </p>
+        </div>
+      </div>
+
+      <!-- Seção Meu plano de hoje -->
+      <div class="section-light watermark-surface">
+        <div class="container">
+          <h2 class="section-heading section-heading-olive section-heading-center">Meu plano de hoje</h2>
+
+          <div class="checklist-card">
+            <div class="progress-track" role="progressbar" aria-label="Progresso do plano de hoje" aria-valuemin="0"
+              aria-valuemax="4" aria-valuenow="0" id="plan-progressbar">
+              <div class="progress-fill" id="plan-progress-fill"></div>
+            </div>
+
+            <ul class="checklist-list" id="plan-checklist">
+              <li>
+                <label class="checklist-item">
+                  <input type="checkbox" class="checklist-checkbox" value="1">
+                  <span class="checklist-box" aria-hidden="true"></span>
+                  <span class="checklist-text">Feche a torneira ao escovar os dentes</span>
+                </label>
+              </li>
+              <li>
+                <label class="checklist-item">
+                  <input type="checkbox" class="checklist-checkbox" value="2">
+                  <span class="checklist-box" aria-hidden="true"></span>
+                  <span class="checklist-text">Troque uma lâmpada comum por uma LED</span>
+                </label>
+              </li>
+              <li>
+                <label class="checklist-item">
+                  <input type="checkbox" class="checklist-checkbox" value="3">
+                  <span class="checklist-box" aria-hidden="true"></span>
+                  <span class="checklist-text">Separe garrafas PET e latas para trocar</span>
+                </label>
+              </li>
+              <li>
+                <label class="checklist-item">
+                  <input type="checkbox" class="checklist-checkbox" value="4">
+                  <span class="checklist-box" aria-hidden="true"></span>
+                  <span class="checklist-text">Faça um banho de até 5 minutos</span>
+                </label>
+              </li>
+            </ul>
+
+            <p class="checklist-status" id="plan-status" aria-live="polite">0 de 4 ações feitas</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção Troque o hábito -->
+      <div class="section-light watermark-surface section-compact-top">
+        <div class="container">
+          <h2 class="section-heading section-heading-olive section-heading-center">Troque o hábito</h2>
+          <p class="section-lead">Veja o que muda na prática com pequenas escolhas diárias.</p>
+
+          <div class="habit-list">
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Torneira aberta enquanto escova os dentes</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>Torneira fechada e aberta só para enxaguar</p>
+              </div>
+            </div>
+
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Luzes comuns acesas o dia todo</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>LED e luz natural; acenda só onde precisa</p>
+              </div>
+            </div>
+
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Carregador na tomada mesmo sem usar</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>Tomada desligada; use uma extensão com botão liga/desliga</p>
+              </div>
+            </div>
+
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Comida jogada fora</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>Compra planejada; aproveite as sobras nas refeições</p>
+              </div>
+            </div>
+
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Água da chuva escorrendo, perdida no quintal</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>Água da chuva guardada para regar plantas e lavar o quintal</p>
+              </div>
+            </div>
+
+            <div class="habit-pair">
+              <div class="habit-card habit-before">
+                <span class="habit-badge habit-badge-before" aria-label="Antes">✗</span>
+                <p>Sacola plástica a cada compra</p>
+              </div>
+              <span class="habit-arrow" aria-hidden="true">→</span>
+              <div class="habit-card habit-after">
+                <span class="habit-badge habit-badge-after" aria-label="Depois">✓</span>
+                <p>Sacola reutilizável; leve a sua própria</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção Cuidados com a água -->
+      <div class="section-light watermark-surface section-compact-top">
+        <div class="container">
+          <h2 class="section-heading section-heading-olive section-heading-center">Cuidados com a água</h2>
+          <p class="section-lead">Ações simples que evitam o desperdício do dia a dia.</p>
+
+          <div class="tips-cards-grid">
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-water">
+                <img src="assets/illustrations/dica-chuveiro.svg" alt="Ilustração de chuveiro" width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Banho de até 5 minutos</h3>
+                <p>Use uma música curta como referência e feche o registro enquanto se ensaboa.</p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-water">
+                <img src="assets/illustrations/dica-vazamento.svg" alt="Ilustração de chave inglesa e gota d'água"
+                  width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Conserte vazamentos</h3>
+                <p>Torneira pingando ou descarga que vaza gasta água todos os dias. Faça o reparo logo.</p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-water">
+                <img src="assets/illustrations/dica-balde.svg" alt="Ilustração de balde com água reutilizável"
+                  width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Reutilize a água da máquina</h3>
+                <p>A água do último enxágue pode ser usada para lavar o chão e o quintal, sem alvejante.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção Cuidados com a energia -->
+      <div class="section-light watermark-surface section-compact-top">
+        <div class="container">
+          <h2 class="section-heading section-heading-olive section-heading-center">Cuidados com a energia</h2>
+          <p class="section-lead">Hábitos práticos que reduzem o valor da conta de luz.</p>
+
+          <div class="tips-cards-grid">
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-energy">
+                <img src="assets/illustrations/dica-led.svg" alt="Ilustração de lâmpada LED" width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Troque por LED</h3>
+                <p>Comece pelas lâmpadas que ficam acesas por mais tempo.</p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-energy">
+                <img src="assets/illustrations/dica-tomada.svg" alt="Ilustração de tomada com botão de desligar"
+                  width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Desligue da tomada</h3>
+                <p>Use uma extensão com botão liga/desliga para TV, som e computador.</p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-band tip-band-energy">
+                <img src="assets/illustrations/dica-ar.svg"
+                  alt="Ilustração de ar-condicionado ajustado para 23 graus Celsius" width="108" height="90">
+              </div>
+              <div class="tip-card-body">
+                <h3>Ar-condicionado em 23 °C</h3>
+                <p>Feche portas e janelas ao ligar e limpe o filtro com frequência.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-cta-center">
+            <a href="#troca" class="btn btn-primary btn-xl" data-route-link="troca">
+              Ver sistema de troca
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé institucional -->
+  <footer class="site-footer">
+    <div class="footer-bg" aria-hidden="true">
+      <img src="assets/agua.jpg" alt="" class="footer-bg-img">
+      <div class="footer-overlay"></div>
+    </div>
+    <div class="container footer-inner">
+      <a href="#inicio" class="footer-brand" data-route-link="inicio" aria-label="EcoGestão — Voltar ao início">
+        <img src="assets/logo.png" alt="Logo EcoGestão" width="64" height="64">
+      </a>
+      <p class="footer-text">
+        O projeto EcoGestão promove o uso sustentável da água através do desenvolvimento de atividades educativas e
+        doações.
+      </p>
+      <div class="footer-spacer" aria-hidden="true"></div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/shimeji.js" defer></script>
+</body>
+
+</html>
