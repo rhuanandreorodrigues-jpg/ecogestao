@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Ecobag reutilizável">
+  <ellipse cx="90" cy="160" rx="46" ry="7" fill="#0f4d1b" opacity="0.1"/>
+  <!-- Handles -->
+  <path d="M 65 56 C 65 24 115 24 115 56" fill="none" stroke="#c8b38f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 65 56 C 65 24 115 24 115 56" fill="none" stroke="#6c5942" stroke-width="3" stroke-linecap="round"/>
+  <!-- Tote bag body -->
+  <path d="M 46 54 L 134 54 L 140 150 C 140 154 137 156 132 156 L 48 156 C 43 156 40 154 40 150 Z" fill="#efe2ca" stroke="#6c5942" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Top fold seam -->
+  <line x1="46" y1="68" x2="134" y2="68" stroke="#c8b38f" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <!-- Eco leaf emblem on bag -->
+  <circle cx="90" cy="108" r="24" fill="#e1ecd1" stroke="#4caf1f" stroke-width="2.5"/>
+  <path d="M 88 122 C 78 117 75 104 82 95 C 90 98 95 108 92 120 Z" fill="#1e7432"/>
+  <path d="M 90 123 C 90 106 101 94 112 94 C 111 110 101 123 90 123 Z" fill="#7bb83a"/>
+</svg>

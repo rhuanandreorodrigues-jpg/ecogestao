@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Mudinha de planta em vaso">
+  <ellipse cx="90" cy="160" rx="42" ry="7" fill="#0f4d1b" opacity="0.1"/>
+  <!-- Stem -->
+  <path d="M 90 98 L 90 54" fill="none" stroke="#1e7432" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Left leaf -->
+  <path d="M 90 76 C 64 76 48 61 50 44 C 70 43 88 57 90 76 Z" fill="#7bb83a" stroke="#116324" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 59 52 C 70 57 80 65 88 74" fill="none" stroke="#d2e17b" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Right leaf -->
+  <path d="M 90 70 C 114 70 132 54 130 37 C 110 37 92 52 90 70 Z" fill="#4caf1f" stroke="#116324" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 121 46 C 111 52 101 59 92 68" fill="none" stroke="#d2e17b" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Top center sprout -->
+  <path d="M 90 56 C 84 44 86 30 92 26 C 98 32 97 45 90 56 Z" fill="#a6d854" stroke="#116324" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soil mound -->
+  <ellipse cx="90" cy="100" rx="34" ry="8" fill="#5b3e2b"/>
+  <!-- Terracotta pot body -->
+  <polygon points="56,102 124,102 114,156 66,156" fill="#cf7247" stroke="#6d371e" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Terracotta pot rim -->
+  <rect x="49" y="92" width="82" height="14" rx="5" fill="#de8358" stroke="#6d371e" stroke-width="3.2"/>
+</svg>
